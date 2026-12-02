@@ -17,7 +17,9 @@ Building **Android / ColorOS system modules**, **Android AI assistants**, and **
 | **[ColorOS-MiHomeBridge](https://github.com/ByteJuno/ColorOS-MiHomeBridge)** | Bridge Mi Home devices into ColorOS 17 Control Center & Device Space · 将米家设备接入 ColorOS 17 控制中心与设备空间 |
 | **[OPPO-Pad-Mini-Root-Research](https://github.com/ByteJuno/OPPO-Pad-Mini-Root-Research)** | Root & root-preserving ColorOS 17 upgrade guides, tools, and evidence for OPPO Pad Mini (`OPD2515`) · OPPO Pad Mini Root 与保 Root 升级研究 |
 
-Maintained ColorOS forks: **[BackStyleMod](https://github.com/ByteJuno/BackStyleMod)** (home-screen back gesture, hidden sidebar handle, tablet support) · **[FlymeFreeform](https://github.com/ByteJuno/FlymeFreeform)** (ColorOS 17 corner gesture & mistouch guard).
+Maintained ColorOS forks:
+- **[BackStyleMod](https://github.com/ByteJuno/BackStyleMod)** — Vertical-pill back gesture & long-swipe Smart Sidebar LSPosed module (adds home-screen gesture, hidden sidebar handle & tablet build) · ColorOS 竖向胶囊返回手势与长滑侧边栏（新增桌面可用、隐藏浮标与平板适配）
+- **[FlymeFreeform](https://github.com/ByteJuno/FlymeFreeform)** — Flyme-style corner-swipe freeform window launcher for ColorOS 17 (adds claim-on-down & mistouch guard) · ColorOS 17 Flyme 风格角落呼出小窗（增强防误触）
 
 ### Android AI Assistants
 
