@@ -25,7 +25,7 @@ Maintained ColorOS forks:
 
 | Project | Description |
 |---|---|
-| **[Theta](https://github.com/ByteJuno/Theta)** | Plugin-first Android AI assistant base where the core owns only the agent loop & safety (Kotlin, MIT, early stage) · 插件化 Android AI 助手基座 |
+| **[Theta](https://github.com/ByteJuno/Theta)** | Plugin-first Android AI assistant base where the core owns only the agent loop & safety (Kotlin, MITNC-1.0) · 插件化 Android AI 助手基座 |
 | **[Eta](https://github.com/ByteJuno/Eta)** | Derivative of `Mangi-11/Eta` with multi-session execution, background virtual display, automation & reviewed learning · 基于 Eta 的深度衍生分支 |
 
 ### Local-First Apps & Tools
