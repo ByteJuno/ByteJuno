@@ -30,44 +30,134 @@
 
 ### ColorOS & Android System Tooling
 
-| Project | Highlights | Status |
-| :--- | :--- | :--- |
-| **[fcmfix-coloros](https://github.com/ByteJuno/fcmfix-coloros)** | Fixes blocked Google FCM push notifications on China-ROM ColorOS 16 / 17 (Root + LSPosed)<br/><sub>修复国行 ColorOS 16 / 17 拦截 Google FCM 推送的 LSPosed 模块</sub> | [![Stars](https://img.shields.io/github/stars/ByteJuno/fcmfix-coloros?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b)](https://github.com/ByteJuno/fcmfix-coloros/stargazers)<br/>[![Release](https://img.shields.io/github/v/release/ByteJuno/fcmfix-coloros?style=flat-square&label=&color=334155)](https://github.com/ByteJuno/fcmfix-coloros/releases) |
-| **[HuaweiPods-ColorOS](https://github.com/ByteJuno/HuaweiPods-ColorOS)** | Brings Huawei earphones & FreeClip controls into ColorOS system UI, Device Space & Fluid Cloud<br/><sub>让华为耳机与 FreeClip 接入 ColorOS 系统界面、设备空间与流体云</sub> | [![Stars](https://img.shields.io/github/stars/ByteJuno/HuaweiPods-ColorOS?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b)](https://github.com/ByteJuno/HuaweiPods-ColorOS/stargazers)<br/>[![Release](https://img.shields.io/github/v/release/ByteJuno/HuaweiPods-ColorOS?include_prereleases&style=flat-square&label=&color=334155)](https://github.com/ByteJuno/HuaweiPods-ColorOS/releases) |
-| **[InstallerX-Revived-AOSP-Module](https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module)** | Auto-synced Magisk / KernelSU / APatch module installing InstallerX Revived as system `PackageInstaller`<br/><sub>自动同步构建的 InstallerX Revived 系统安装器模块</sub> | [![Stars](https://img.shields.io/github/stars/ByteJuno/InstallerX-Revived-AOSP-Module?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b)](https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module/stargazers)<br/>[![Release](https://img.shields.io/github/v/release/ByteJuno/InstallerX-Revived-AOSP-Module?include_prereleases&style=flat-square&label=&color=334155)](https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module/releases) |
-| **[OPPO-Pad-Mini-Root-Research](https://github.com/ByteJuno/OPPO-Pad-Mini-Root-Research)** | Root & root-preserving ColorOS 17 upgrade guides, tools, and evidence for OPPO Pad Mini (`OPD2515`)<br/><sub>OPPO Pad Mini (`OPD2515`) Root 与 ColorOS 17 保 Root 升级指南及工具</sub> | [![Stars](https://img.shields.io/github/stars/ByteJuno/OPPO-Pad-Mini-Root-Research?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b)](https://github.com/ByteJuno/OPPO-Pad-Mini-Root-Research/stargazers)<br/>[![Release](https://img.shields.io/github/v/release/ByteJuno/OPPO-Pad-Mini-Root-Research?include_prereleases&style=flat-square&label=&color=334155)](https://github.com/ByteJuno/OPPO-Pad-Mini-Root-Research/releases) |
-| **[ColorOS-MiHomeBridge](https://github.com/ByteJuno/ColorOS-MiHomeBridge)** | Bridges Mi Home devices into ColorOS 17 Control Center tiles & Device Space native cards<br/><sub>将米家设备接入 ColorOS 17 原生控制中心与设备空间大卡片</sub> | [![Stars](https://img.shields.io/github/stars/ByteJuno/ColorOS-MiHomeBridge?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b)](https://github.com/ByteJuno/ColorOS-MiHomeBridge/stargazers)<br/>[![Release](https://img.shields.io/github/v/release/ByteJuno/ColorOS-MiHomeBridge?include_prereleases&style=flat-square&label=&color=334155)](https://github.com/ByteJuno/ColorOS-MiHomeBridge/releases) |
-
-<details>
-<summary><strong>More maintained ColorOS forks / 其他维护中的 ColorOS 增强分支 (2)</strong></summary>
-<br/>
-
-- **[BackStyleMod](https://github.com/ByteJuno/BackStyleMod)** — Vertical-pill back gesture & long-swipe Smart Sidebar LSPosed module; adds home-screen gesture support, hidden sidebar handle & tablet build · ColorOS 竖向胶囊返回手势与长滑侧边栏（新增桌面可用、隐藏浮标与平板适配）
-- **[FlymeFreeform](https://github.com/ByteJuno/FlymeFreeform)** — Flyme-style corner-swipe freeform window launcher for ColorOS 17; adds claim-on-down & landscape/game mistouch guard · ColorOS 17 Flyme 风格角落呼出小窗（增强防误触）
-
-</details>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/fcmfix-coloros"><strong>fcmfix-coloros</strong></a><br/>
+      <a href="https://github.com/ByteJuno/fcmfix-coloros/stargazers"><img src="https://img.shields.io/github/stars/ByteJuno/fcmfix-coloros?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b" alt="Stars" /></a>
+      <a href="https://github.com/ByteJuno/fcmfix-coloros/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/fcmfix-coloros?style=flat-square&label=&color=334155" alt="Release" /></a><br/>
+      LSPosed module fixing blocked Google FCM push on China-ROM ColorOS 16 / 17.<br/>
+      <sub>修复国行 ColorOS 16 / 17 拦截 Google FCM 推送的 LSPosed 模块</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/HuaweiPods-ColorOS"><strong>HuaweiPods-ColorOS</strong></a><br/>
+      <a href="https://github.com/ByteJuno/HuaweiPods-ColorOS/stargazers"><img src="https://img.shields.io/github/stars/ByteJuno/HuaweiPods-ColorOS?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b" alt="Stars" /></a>
+      <a href="https://github.com/ByteJuno/HuaweiPods-ColorOS/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/HuaweiPods-ColorOS?include_prereleases&style=flat-square&label=&color=334155" alt="Release" /></a><br/>
+      Brings Huawei earphones &amp; FreeClip controls into ColorOS system UI, Device Space &amp; Fluid Cloud.<br/>
+      <sub>让华为耳机与 FreeClip 接入 ColorOS 系统界面、设备空间与流体云</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module"><strong>InstallerX-Revived-AOSP-Module</strong></a><br/>
+      <a href="https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module/stargazers"><img src="https://img.shields.io/github/stars/ByteJuno/InstallerX-Revived-AOSP-Module?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b" alt="Stars" /></a>
+      <a href="https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/InstallerX-Revived-AOSP-Module?include_prereleases&style=flat-square&label=&color=334155" alt="Release" /></a><br/>
+      Auto-synced Magisk / KernelSU / APatch module installing InstallerX Revived as system <code>PackageInstaller</code>.<br/>
+      <sub>自动同步构建的 InstallerX Revived 系统安装器模块</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/OPPO-Pad-Mini-Root-Research"><strong>OPPO-Pad-Mini-Root-Research</strong></a><br/>
+      <a href="https://github.com/ByteJuno/OPPO-Pad-Mini-Root-Research/stargazers"><img src="https://img.shields.io/github/stars/ByteJuno/OPPO-Pad-Mini-Root-Research?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b" alt="Stars" /></a>
+      <a href="https://github.com/ByteJuno/OPPO-Pad-Mini-Root-Research/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/OPPO-Pad-Mini-Root-Research?include_prereleases&style=flat-square&label=&color=334155" alt="Release" /></a><br/>
+      Root &amp; root-preserving ColorOS 17 upgrade guides, tools, and evidence for OPPO Pad Mini (<code>OPD2515</code>).<br/>
+      <sub>OPPO Pad Mini Root 与 ColorOS 17 保 Root 升级指南、工具与实测记录</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/ColorOS-MiHomeBridge"><strong>ColorOS-MiHomeBridge</strong></a><br/>
+      <a href="https://github.com/ByteJuno/ColorOS-MiHomeBridge/stargazers"><img src="https://img.shields.io/github/stars/ByteJuno/ColorOS-MiHomeBridge?style=flat-square&label=%E2%98%85&color=10b981&labelColor=1e293b" alt="Stars" /></a>
+      <a href="https://github.com/ByteJuno/ColorOS-MiHomeBridge/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/ColorOS-MiHomeBridge?include_prereleases&style=flat-square&label=&color=334155" alt="Release" /></a><br/>
+      Bridges Mi Home devices into ColorOS 17 Control Center tiles &amp; Device Space native cards.<br/>
+      <sub>将米家设备接入 ColorOS 17 原生控制中心小卡片与设备空间大卡片</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Maintained ColorOS Forks</strong><br/>
+      <code>LSPosed</code> &middot; <code>ColorOS 17</code><br/>
+      &bull; <a href="https://github.com/ByteJuno/BackStyleMod"><strong>BackStyleMod</strong></a> — vertical-pill back gesture &amp; long-swipe Smart Sidebar (home-screen + hidden handle + tablet)<br/>
+      &bull; <a href="https://github.com/ByteJuno/FlymeFreeform"><strong>FlymeFreeform</strong></a> — Flyme corner-swipe freeform windows with claim-on-down &amp; mistouch guard
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Theta Ecosystem
 
-> Plugin-first Android AI assistant architecture — keep the core minimal, extend everything via plugins.
+> Plugin-first Android AI assistant architecture — keep the core minimal, extend everything via signed plugins.
 
-| Project | Role | Highlights |
-| :--- | :---: | :--- |
-| **[Theta](https://github.com/ByteJuno/Theta)** | `Core` | Plugin-first Android AI assistant base where the core owns only the agent loop & safety (Kotlin, Compose, MCP, dex & script plugins)<br/><sub>“万物可插拔”的 Android AI 助手基座（MITNC-1.0）</sub> |
-| **[theta-pc-bridge](https://github.com/ByteJuno/theta-pc-bridge)** | `Plugin` | Encrypted TLS 1.3 reverse ADB bridge plugin with dual-mode keep-alive (Root daemon / Host FGS) & lockscreen unlock<br/><sub>Theta 加密反向 ADB 电脑桥接插件（双模式后台保活 + 锁屏解锁）</sub> |
-| **[theta-plugins](https://github.com/ByteJuno/theta-plugins)** | `Index` | Official signed static plugin market index powered by Ed25519 signatures & GitHub Pages<br/><sub>Theta 官方插件市场静态签名索引仓库</sub> |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/Theta"><strong>Theta</strong></a> &nbsp;<code>Core</code><br/>
+      <a href="https://github.com/ByteJuno/Theta/stargazers"><img src="https://img.shields.io/github/stars/ByteJuno/Theta?style=flat-square&label=%E2%98%85&color=0284c7&labelColor=1e293b" alt="Stars" /></a>
+      <img src="https://img.shields.io/badge/Kotlin-MITNC--1.0-334155?style=flat-square" alt="Kotlin MITNC-1.0" /><br/>
+      Plugin-first Android AI assistant base where the core owns only the agent loop &amp; safety (Compose, MCP, dex &amp; script plugins).<br/>
+      <sub>“万物可插拔”的 Android AI 助手基座，核心精简、能力全插件化</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/theta-plugins"><strong>theta-plugins</strong></a> &nbsp;<code>Index</code><br/>
+      <img src="https://img.shields.io/badge/Ed25519-GitHub_Pages-334155?style=flat-square" alt="Ed25519 Signed Index" /><br/>
+      Official signed static plugin market index with Ed25519 anti-tamper verification &amp; GitHub Pages delivery.<br/>
+      <sub>Theta 官方插件市场静态签名索引仓库（Ed25519 防篡改分发）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/theta-plugin-coloros"><strong>theta-plugin-coloros</strong></a> &nbsp;<code>Plugin</code><br/>
+      <a href="https://github.com/ByteJuno/theta-plugin-coloros/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/theta-plugin-coloros?include_prereleases&style=flat-square&label=&color=0284c7" alt="Release" /></a><br/>
+      Unified ColorOS deep-hook &amp; AI Memory integration suite for Theta (API Level 2).<br/>
+      <sub>Theta ColorOS 深度系统集成与 AI 记忆插件套件</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/theta-plugin-hyperos"><strong>theta-plugin-hyperos</strong></a> &nbsp;<code>Plugin</code><br/>
+      <a href="https://github.com/ByteJuno/theta-plugin-hyperos/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/theta-plugin-hyperos?include_prereleases&style=flat-square&label=&color=0284c7" alt="Release" /></a><br/>
+      HyperOS deep integration suite: power-button assistant &amp; Google Circle to Search in one plugin.<br/>
+      <sub>Theta HyperOS 深度集成套件（电源键唤醒与画圈搜索二合一）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/theta-pc-bridge"><strong>theta-pc-bridge</strong></a> &nbsp;<code>Plugin</code><br/>
+      <a href="https://github.com/ByteJuno/theta-pc-bridge/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/theta-pc-bridge?include_prereleases&style=flat-square&label=&color=0284c7" alt="Release" /></a><br/>
+      Encrypted TLS 1.3 reverse ADB bridge with dual-mode keep-alive (Root daemon / Host FGS) &amp; lockscreen unlock.<br/>
+      <sub>Theta 加密反向 ADB 电脑桥接插件（双模式后台保活 + 锁屏解锁）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ByteJuno/theta-plugin-magpie"><strong>theta-plugin-magpie</strong></a> &nbsp;<code>Plugin</code><br/>
+      <a href="https://github.com/ByteJuno/theta-plugin-magpie/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/theta-plugin-magpie?include_prereleases&style=flat-square&label=&color=0284c7" alt="Release" /></a><br/>
+      Thin-wrapper Magpie AI Gateway plugin for Theta with bilingual zh/en UI (API Level 2).<br/>
+      <sub>Theta Magpie AI 网关薄壳插件（支持中英双语界面）</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Local-First Apps & Tools
 
-| Project | Platform | Highlights | Release |
-| :--- | :---: | :--- | :---: |
-| **[kaogongbox](https://github.com/ByteJuno/kaogongbox)** | `Android` | Offline mini-game box for civil service exam prep: 5 rapid-recall games, 13-week streak heatmap & mistake reinforcement<br/><sub>考公小盒：纯离线原生安卓考公速记小游戏盒子（5 款小游戏 + 打卡热力图）</sub> | [![Release](https://img.shields.io/github/v/release/ByteJuno/kaogongbox?include_prereleases&style=flat-square&label=&color=10b981)](https://github.com/ByteJuno/kaogongbox/releases) |
-| **[medbox](https://github.com/ByteJuno/medbox)** | `Android` | Minimalist offline medication tracker & exact-alarm reminder app with MIUI / ColorOS home-screen widgets<br/><sub>药盒：极简纯本地吃药打卡与提醒 App（零联网零第三方依赖，含桌面小组件）</sub> | [![Release](https://img.shields.io/github/v/release/ByteJuno/medbox?include_prereleases&style=flat-square&label=&color=10b981)](https://github.com/ByteJuno/medbox/releases) |
-| **[lecture-video-studio](https://github.com/ByteJuno/lecture-video-studio)** | `Local GPU` | Self-hosted web app turning slides + scripts into voice-cloned, subtitled lecture videos (CosyVoice3 / VoxCPM2 / Qwen3-ASR)<br/><sub>录课视频工坊：本地显卡运行的课件配音与零错字字幕视频生成工具</sub> | `Self-hosted` |
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ByteJuno/kaogongbox"><strong>kaogongbox</strong></a><br/>
+      <a href="https://github.com/ByteJuno/kaogongbox/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/kaogongbox?include_prereleases&style=flat-square&label=Android&color=6366f1&labelColor=1e293b" alt="Release" /></a><br/>
+      Offline mini-game box for civil service exam prep: 5 rapid-recall games &amp; 13-week streak heatmap.<br/>
+      <sub>考公小盒：纯离线安卓考公速记小游戏盒子（5 款小游戏 + 打卡热力图）</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ByteJuno/medbox"><strong>medbox</strong></a><br/>
+      <a href="https://github.com/ByteJuno/medbox/releases"><img src="https://img.shields.io/github/v/release/ByteJuno/medbox?include_prereleases&style=flat-square&label=Android&color=6366f1&labelColor=1e293b" alt="Release" /></a><br/>
+      Minimalist offline medication tracker &amp; exact-alarm reminder with MIUI / ColorOS widgets.<br/>
+      <sub>药盒：极简纯本地吃药打卡与提醒 App（零联网、含桌面小组件）</sub>
+    </td>
+    <td width="34%" valign="top">
+      <a href="https://github.com/ByteJuno/lecture-video-studio"><strong>lecture-video-studio</strong></a><br/>
+      <img src="https://img.shields.io/badge/Local_GPU-Python-6366f1?style=flat-square&labelColor=1e293b" alt="Local GPU Python" /><br/>
+      Self-hosted web app turning slides + scripts into voice-cloned, subtitled lecture videos.<br/>
+      <sub>录课视频工坊：本地显卡课件克隆配音与零错字字幕视频工具</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -87,18 +177,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ByteJuno&show_icons=true&bg_color=00000000&title_color=34d399&icon_color=34d399&text_color=c9d1d9&border_color=30363d&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ByteJuno&show_icons=true&bg_color=00000000&title_color=059669&icon_color=059669&text_color=24292f&border_color=d0d7de&border_radius=10" />
-    <img height="165" alt="ByteJuno's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ByteJuno&show_icons=true&bg_color=00000000&title_color=059669&icon_color=059669&text_color=24292f&border_color=d0d7de&border_radius=10" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteJuno&layout=compact&langs_count=6&exclude_repo=Eta,BackStyleMod,FlymeFreeform,docker-controller-bot,coloros_gms_extreme_fix&bg_color=00000000&title_color=34d399&text_color=c9d1d9&border_color=30363d&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteJuno&layout=compact&langs_count=6&exclude_repo=Eta,BackStyleMod,FlymeFreeform,docker-controller-bot,coloros_gms_extreme_fix&bg_color=00000000&title_color=059669&text_color=24292f&border_color=d0d7de&border_radius=10" />
-    <img height="165" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteJuno&layout=compact&langs_count=6&exclude_repo=Eta,BackStyleMod,FlymeFreeform,docker-controller-bot,coloros_gms_extreme_fix&bg_color=00000000&title_color=059669&text_color=24292f&border_color=d0d7de&border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="ByteJuno GitHub activity and top languages" src="./assets/stats-light.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <sub>Release announcements &amp; build updates &rarr; <a href="https://t.me/ByteJuno">Telegram @ByteJuno</a></sub>
+  <sub>Stats auto-updated daily via GitHub Actions &nbsp;&middot;&nbsp; Release announcements &rarr; <a href="https://t.me/ByteJuno">Telegram @ByteJuno</a></sub>
 </p>
